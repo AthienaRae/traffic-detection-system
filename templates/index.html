@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Traffic Detection</title>
+</head>
+<body style="text-align:center; font-family:Arial;">
+
+    <h1>🚦 Traffic Detection System</h1>
+
+    <form method="POST" enctype="multipart/form-data">
+        <input type="file" name="video" required>
+        <br><br>
+        <button type="submit">Upload & Detect</button>
+    </form>
+
+    {% if video %}
+        <h2>Processed Video:</h2>
+        <video width="600" controls>
+            <source src="{{ url_for('static', filename='output.mp4') }}" type="video/mp4">
+        </video>
+    {% endif %}
+
+</body>
+</html>

@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+uploads/
+static/output.mp4
+yolov8n.pt
